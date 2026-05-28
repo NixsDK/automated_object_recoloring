@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# AI model binaries / runtime caches
+*.onnx
+*.pth
+*.pt
+*.bin
+*.safetensors
+.u2net/
+
+# Keep SAM repos local-only (do not push)
+segment-anything/
+sam2/
+
+# Local data and outputs
+U-2-Net/output_images*/
+U-2-Net/test_data/
+U-2-Net/reference_images/
+U-2-Net/nasa_backups/
+U-2-Net/.venv310/
+U-2-Net/*processing_log*.txt
+U-2-Net/*.csv
+!U-2-Net/examples/*.csv
+
+# Keep only maintained script in top-level U-2-Net
+U-2-Net/batch_recolor_v*.py
+U-2-Net/batch_recolor_with_mask.py
+U-2-Net/batch_recolor_professional_fixed.py
+U-2-Net/test*.py
+U-2-Net/TESTING.py
+
+# OS artifacts
+Thumbs.db
+.DS_Store
